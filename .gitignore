@@ -1,2 +1,5 @@
 __pycache__/
 parameters.py
+response_data.json
+config.bat
+node_modules
